@@ -2,7 +2,21 @@
 
 Formato: lo más nuevo arriba. Cada versión tiene su etiqueta `carcasa-vN` y su carpeta `carcasa/vN/`.
 
-## v2 · 2026-12-21 · actual
+## v3 · 2026-12-21 · actual
+
+Revisión de diseño: quitar lo que sobraba y agregar lo que faltaba para calor y seguridad eléctrica.
+
+- **Quitado:** placas de empalme de la charola (piezas `13_empalme_charola_pared` y `14_empalme_charola_piso`). Ahorra 6 insertos y 6 tornillos. La charola queda unida por machihembrado, 4 tornillos a la pared y 8 al cuerpo.
+- **Quitado:** entrada trasera de la red (PG13.5). La red entra solo por el prensaestopas PG9 de abajo a la derecha.
+- **Nuevo:** pieza `17_tapa_127v`, tapa con "127 V" grabado sobre conectores de red, portafusible y entrada de la fuente. Se atornilla a 2 postes nuevos de la divisoria.
+- **Nuevo:** ventilas junto a la fuente (3 ranuras abajo, 6 en la pared lateral derecha).
+- **Nuevo:** cojín para microswitch anti-sabotaje KW11-3Z en la pared derecha y empujador en el faldón del bisel (GPIO25).
+- **Nuevo:** ranura de empaque de 2 × 1.5 mm en el bisel para cordón EPDM o silicón de Ø2 mm.
+- **Cambio:** la fuente se movió a (92, 10.5), 18.5 mm más arriba, para dejar lugar a la zona de 127 V.
+- **Cambio:** piezas renumeradas (empalmes de cuerpo y bisel, retén de pantalla y tapa quedan como 13 a 17).
+- **Guía:** orden para desarmar (primero la visera), tornillería e insertos actualizados, notas para la versión de metal.
+
+## v2 · 2026-12-21
 
 - **Nuevo:** machihembrado en los cortes de charola, cuerpo, bisel y visera. Lengüeta de 2 × 5 mm en la mitad izquierda, ranura con 0.2 mm de holgura por lado en la derecha, bisel de 45° para imprimir sin soportes.
 - **Cambio:** paredes engrosadas de 3 a 6 mm en una franja de 20 mm en el corte. Nervio bajo el voladizo de la visera.
