@@ -2,7 +2,15 @@
 
 Formato: lo más nuevo arriba. Cada versión tiene su etiqueta `carcasa-vN` y su carpeta `carcasa/vN/`.
 
-## v1 · 2026-12-21 · actual
+## v2 · 2026-12-21 · actual
+
+- **Nuevo:** machihembrado en los cortes de charola, cuerpo, bisel y visera. Lengüeta de 2 × 5 mm en la mitad izquierda, ranura con 0.2 mm de holgura por lado en la derecha, bisel de 45° para imprimir sin soportes.
+- **Cambio:** paredes engrosadas de 3 a 6 mm en una franja de 20 mm en el corte. Nervio bajo el voladizo de la visera.
+- **Cambio:** las mitades izquierdas crecen unos 4–5 mm por la lengüeta (charola y cuerpo 140 → 145 mm, bisel 151 → 155 mm, visera 112 → 116 mm).
+- Las placas de empalme se conservan: el machihembrado alinea y las placas aprietan.
+- **Imágenes nuevas:** `detalle_bisel.jpg` y `detalle_cuerpo.jpg`.
+
+## v1 · 2026-12-21
 
 Primera versión imprimible en la Bambu Lab A1 mini.
 
