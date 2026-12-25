@@ -1,4 +1,4 @@
-"""Carcasa C (control de acceso) - piezas imprimibles en PETG para Bambu Lab A1 mini.
+"""Carcasa C (control de asistencias) - piezas imprimibles en PETG para Bambu Lab A1 mini.
 
 Ejes del ensamble (mm): x = ancho, y = alto, z = hacia fuera de la pared (pared en z = 0).
 Capas: charola de batería z 0-25 | placa divisoria z 23-25 | cuerpo z 25-73 | bisel z 73-79 | visera arriba.
@@ -218,7 +218,7 @@ def divisoria():
     # postes con inserto para la tapa de 127 V
     for x, y in TAPA_POSTES:
         s = s.union(cyl(8, Z_DIV0 + 1.99, 6, x, y)).cut(hole_z(x, y, INS_D, Z_DIV0 + 8 - INS_L, Z_DIV0 + 9))
-    # ranuras para cinchos: fuente AC-DC, relé, reductor de la Pi, bornera
+    # ranuras para cinchos: fuente AC-DC, reductor de la Pi, bornera
     slots = [(PSU_C[0] + dx, PSU_C[1] + y) for dx in (-31, 31) for y in (-30, 30)] + \
             [(-105 + dx, 30) for dx in (-17, 17)] + [(-35 + dx, -62) for dx in (-31, 31)] + \
             [(81 + dx, -59) for dx in (-16, 14)] + [(111 + dx, -59) for dx in (-10, 12)]

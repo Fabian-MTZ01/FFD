@@ -92,7 +92,7 @@ Abajo, el bisel se fija con 2 tornillos que entran por la pared inferior del cue
 
 1. Instala todos los insertos.
 2. Une las mitades de la charola con sus 3 empalmes. Atorníllala a la pared (4 pijas). Mete la batería y los módulos del respaldo con cinchos.
-3. Une las mitades de la divisoria apoyándolas en los postes. Fija la Raspberry Pi, la fuente, el relé y la bornera.
+3. Une las mitades de la divisoria apoyándolas en los postes. Fija la Raspberry Pi, la fuente y la bornera.
 4. Une las mitades del cuerpo con sus 2 empalmes y atorníllalo sobre la divisoria a los 8 postes de la charola.
 5. Arma el bisel: une las mitades, pon el disco de acrílico y el soporte de cámara, coloca la pantalla en su cajera y apriétala con los 4 retenes. Atornilla la base de huella desde atrás y mete el sensor.
 6. Conecta los cables, mete el bisel en el cuerpo hasta que cierren los ganchos y pon los 2 tornillos de abajo.

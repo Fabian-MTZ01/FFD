@@ -109,7 +109,7 @@ Carcasa armada: 280 × 160 × 79 mm (101 mm de fondo con la visera).
 
 1. Instala los insertos.
 2. Une las mitades de la charola (machihembrado) y atorníllala a la pared. Mete la batería y los módulos del respaldo con cinchos.
-3. Coloca las mitades de la divisoria sobre los postes. Fija la Pi, la fuente, el relé, los conectores de red y el portafusible. Atornilla la tapa de 127 V.
+3. Coloca las mitades de la divisoria sobre los postes. Fija la Pi, la fuente, los conectores de red y el portafusible. Atornilla la tapa de 127 V.
 4. Une las mitades del cuerpo (machihembrado + 2 empalmes) y atorníllalo sobre la divisoria a los 8 postes. Monta el microswitch.
 5. Arma el bisel: une las mitades, pon el disco de acrílico y el soporte de cámara, la pantalla con sus 4 retenes, la base de huella con el sensor y el cordón de empaque.
 6. Conecta los cables, mete el bisel hasta que cierren los ganchos y pon los 2 tornillos de abajo.

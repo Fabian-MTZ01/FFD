@@ -1,6 +1,6 @@
-# FFD · Sistema de seguridad para puertas
+# FFD · Sistema de control de asistencias
 
-Control de acceso con reconocimiento facial, huella y teclado numérico en pantalla, basado en Raspberry Pi.
+Administrador de asistencias para empresas con reconocimiento facial, huella y teclado numérico en pantalla, basado en Raspberry Pi.
 
 Este repositorio guarda las versiones de los prototipos de la carcasa junto con sus especificaciones.
 
